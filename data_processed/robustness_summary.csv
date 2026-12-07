@@ -1,0 +1,4 @@
+Comparison,ARI_Score,Coverage_Pct
+K-means vs Ward Hierarchical,0.7328,100.0
+K-means vs HDBSCAN (Core only),1.0,44.2
+Country Bootstrap (100 runs),0.9276,100.0

@@ -1,0 +1,64 @@
+{
+  "name": "Happiness_Cluster_Theme_LargeFont",
+  "dataColors": [
+    "#D95F02",
+    "#7570B3",
+    "#1B9E77",
+    "#E7298A",
+    "#66A61E",
+    "#E6AB02",
+    "#A6761D",
+    "#666666"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#111827",
+  "tableAccent": "#1B9E77",
+  "textClasses": {
+    "callout": {
+      "fontSize": 36,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#111827"
+    },
+    "title": {
+      "fontSize": 22,
+      "fontFace": "Segoe UI Bold",
+      "color": "#111827"
+    },
+    "header": {
+      "fontSize": 20,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1F2937"
+    },
+    "label": {
+      "fontSize": 20,
+      "fontFace": "Segoe UI",
+      "color": "#374151"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E5E7EB" } }, "radius": 12 }],
+        "dropShadow": [{ "show": true, "color": { "solid": { "color": "#000000" } }, "position": "Outer", "preset": "BottomRight" }],
+        "title": [{ "fontSize": 22, "fontFamily": "Segoe UI Bold", "fontColor": { "solid": { "color": "#111827" } } }],
+        "labels": [{ "fontSize": 20 }],
+        "categoryAxis": [{ "fontSize": 20 }],
+        "valueAxis": [{ "fontSize": 20 }],
+        "legend": [{ "fontSize": 20 }]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "values": [{ "fontSize": 20 }],
+        "columnHeaders": [{ "fontSize": 20, "fontFamily": "Segoe UI Bold" }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "items": [{ "fontSize": 20 }],
+        "header": [{ "fontSize": 20 }]
+      }
+    }
+  }
+}

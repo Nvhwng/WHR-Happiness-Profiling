@@ -1,0 +1,5 @@
+Transition_Period,Year_End,Countries_Switched,Total_Paired_Countries,Switch_Rate_Pct,Mean_Boundary_Ratio_Switchers,Mean_Boundary_Ratio_Stable
+2015→2016,2016,2,152,1.32,0.949,0.553
+2016→2017,2017,7,155,4.52,0.941,0.528
+2017→2018,2018,10,156,6.41,0.727,0.526
+2018→2019,2019,4,155,2.58,0.76,0.522

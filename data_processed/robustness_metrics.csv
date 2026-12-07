@@ -1,0 +1,4 @@
+Check,Metric,Value,Note
+Ward Hierarchical (k=3),Adjusted Rand Index (ARI),0.7328,Full dataset (N=782)
+HDBSCAN Core Points,Adjusted Rand Index (ARI),1.0,On 44.2% core points (55.8% boundary/noise)
+Country Bootstrap (100x),Mean ARI (±SD),0.9701,SD = 0.0208 (80% country subsampling)
